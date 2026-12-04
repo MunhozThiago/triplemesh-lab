@@ -38,6 +38,8 @@ Signing-key separation is documented in [docs/KEY_POLICY.md](docs/KEY_POLICY.md)
 and hardware work is gated by [docs/HARDWARE_CANARY_EXIT_CRITERIA.md](docs/HARDWARE_CANARY_EXIT_CRITERIA.md).
 The public-repository boundary for official upstream firmware is documented in
 [docs/GITHUB_PUBLICATION_CHECKLIST.md](docs/GITHUB_PUBLICATION_CHECKLIST.md).
+The Wokwi ESP32-S3 bootloader laboratory is in
+[simulators/wokwi](simulators/wokwi/README.md).
 
 ## Simulator Gate B
 

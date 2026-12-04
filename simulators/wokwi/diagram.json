@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "TripleMesh Lab",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "flashSize": "16",
+        "psramSize": "2",
+        "serialInterface": "USB_SERIAL_JTAG"
+      }
+    }
+  ],
+  "connections": [],
+  "dependencies": {}
+}

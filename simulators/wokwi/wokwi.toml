@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "../../artifacts/wokwi/triplemesh-full.bin"
+elf = "../../artifacts/wokwi/triplemesh.elf"
