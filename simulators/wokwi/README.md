@@ -9,6 +9,12 @@ layout, and boot-selection behavior once the real TripleMesh bootloader exists.
 It does not validate Secure Boot v2, physical flash encryption, display, PA,
 GPIO, power, thermal, or LoRa behavior.
 
+The first local smoke run has authenticated with Wokwi, loaded the 16 MB image,
+and reached the ESP32-S3 ROM boot output. It does not yet prove second-stage
+TripleMesh slot selection because the repository does not contain the actual
+TripleMesh bootloader binary; the current MeshCore binary is only a candidate
+application image.
+
 ## Build a complete image
 
 The repository currently has no production TripleMesh bootloader binary. When
