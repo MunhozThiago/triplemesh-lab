@@ -1,0 +1,14 @@
+.venv/
+vendor/.venv-meshtasticator/
+vendor/*
+!vendor/.gitkeep
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+out/
+*.log
+secrets/
+artifacts/
