@@ -25,3 +25,11 @@ python tools\build_wokwi_image.py `
 
 The output is ignored under `artifacts/`. Point `wokwi.toml` at that output
 and run it with Wokwi CLI or the Wokwi VS Code extension.
+
+For CLI execution, Wokwi requires a `WOKWI_CLI_TOKEN` from the Wokwi CI
+Dashboard. Set it only in the local process environment; do not commit it:
+
+```powershell
+$env:WOKWI_CLI_TOKEN = "wok_..."
+wokwi-cli . --timeout 10000
+```

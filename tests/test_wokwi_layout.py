@@ -7,6 +7,7 @@ PARTITIONS = ROOT / "simulators" / "wokwi" / "partitions.csv"
 
 def test_wokwi_targets_heltec_flash_geometry():
     diagram = (ROOT / "simulators" / "wokwi" / "diagram.json").read_text()
+    assert '"type": "board-esp32-s3-devkitc-1"' in diagram
     assert '"flashSize": "16"' in diagram
     assert '"psramSize": "2"' in diagram
 
